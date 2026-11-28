@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.6",
-    "versionCode": 9,
+    "versionName": "0.3.8",
+    "versionCode": 11,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "4a27263d1b764135ed51eef06ec10d8a4b9629cb77adce16b20a5ee347c02014",
-    "notes": "HID mouse+media, Settings gear, GATT toolkit, new WiFi attacks, custom OUI, Stakeout radar, Threats, deauth fix."
+    "sha256": "86b18c2136d2ba578eeeb18d77f65a49f3a5f676538cdd6bebfaf29174abe43f",
+    "notes": "Full-screen Stakeout radar, Bloodhound+Overwatch self-serve scans, Mesh recon, HID mouse/media, GATT toolkit, new WiFi attacks, deauth fix."
   },
   "firmware": {
-    "version": "v0.3.3",
+    "version": "v0.3.4",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "36d7ad7837a5172a0c92fc8e84343ec395d8266a2a0e4ddcd4754ef22a6c92bc",
-    "notes": "HID mouse+media, BLE GATT client, new WiFi attacks, threat detection, ext-adv BLE spam, deauth fix. Public build: attacks disabled."
+    "sha256": "94154f7b8d26dfa18153a9f6e5bc6890b4de313a8dd634ed4df19a09df236158",
+    "notes": "802.15.4 mesh recon (experimental), HID mouse/media, GATT client, new WiFi attacks, threat detection, deauth fix. Public build: attacks disabled."
   }
 }
