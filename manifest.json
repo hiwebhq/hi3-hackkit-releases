@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.3",
-    "versionCode": 6,
+    "versionName": "0.3.4",
+    "versionCode": 7,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "492d7b9b8e45dba73920c13ee91998ed436afa2bb2cee64a73ca78ab69adc1ca",
-    "notes": "Disconnect fix, clearer update labels, Stakeout, Capture/Loot, attacks + portal brand templates."
+    "sha256": "c0b072c2c7fbb094a0015e9bc2ade7067cac783ccb5be60ecb168c91fbe8e512",
+    "notes": "Deauth fix, Threats (deauth+rogue detection), ext-adv BLE spam, Stakeout, Capture/Loot."
   },
   "firmware": {
-    "version": "v0.3.0",
+    "version": "v0.3.1",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "248e89772b391b1ff2a24980e01cd5f2211cbecce5a504c4e16444e4fd4b11df",
-    "notes": "Extended-advertising BLE spam (rotating MAC), Wi-Fi scan crash fix, drone Remote-ID, TLS OTA. Public build ships with attacks disabled."
+    "sha256": "7b90f951855432284c08774e6ad3644ea29979c2abd9da8d50b2695ed496e1a3",
+    "notes": "Deauth target-parsing fix, threat detection, new WiFi attacks, ext-adv BLE spam. Public build: attacks disabled."
   }
 }
