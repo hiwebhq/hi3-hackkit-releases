@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.5",
-    "versionCode": 8,
+    "versionName": "0.3.6",
+    "versionCode": 9,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "52536670137b1425d98bdc721492734a82387dfb4a4c44317cc3905b59571fb4",
-    "notes": "GATT toolkit, new WiFi attacks UI, custom OUI tags, Stakeout radar, Threats, deauth fix."
+    "sha256": "4a27263d1b764135ed51eef06ec10d8a4b9629cb77adce16b20a5ee347c02014",
+    "notes": "HID mouse+media, Settings gear, GATT toolkit, new WiFi attacks, custom OUI, Stakeout radar, Threats, deauth fix."
   },
   "firmware": {
-    "version": "v0.3.2",
+    "version": "v0.3.3",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "cbca1333f059ee2d2dcea3cb39e7b65c839ea017b897a6638e25a309bd3caf2a",
-    "notes": "BLE GATT client, new WiFi attacks, threat detection, ext-adv BLE spam, deauth fix. Public build: attacks disabled."
+    "sha256": "36d7ad7837a5172a0c92fc8e84343ec395d8266a2a0e4ddcd4754ef22a6c92bc",
+    "notes": "HID mouse+media, BLE GATT client, new WiFi attacks, threat detection, ext-adv BLE spam, deauth fix. Public build: attacks disabled."
   }
 }
