@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.2.0",
-    "versionCode": 2,
+    "versionName": "0.3.1",
+    "versionCode": 4,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "1d665e4597e3cfa5cca38f0f9eeeda146c7b9f2320af6a48dbb71b2123d4e249",
-    "notes": "Loot/PCAP retrieval, drone map, stealth theme, Stakeout-ready UI, working indicators, module reorg, portal brand templates."
+    "sha256": "c1fb05af7d38bf1d5b7cfd8fa27f053ff6f0367d44a36de58e4246ca0c1e1dbd",
+    "notes": "Stakeout, Capture/Loot + attacks pages, portal brand templates, banner polish, disconnect fix."
   },
   "firmware": {
     "version": "v0.2.0",
