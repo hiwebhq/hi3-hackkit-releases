@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.2",
-    "versionCode": 5,
+    "versionName": "0.3.3",
+    "versionCode": 6,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "1a6a337a5ce3c1d26074345af113884a2fedf8e834e1b54f249ff9ca535a3887",
+    "sha256": "492d7b9b8e45dba73920c13ee91998ed436afa2bb2cee64a73ca78ab69adc1ca",
     "notes": "Disconnect fix, clearer update labels, Stakeout, Capture/Loot, attacks + portal brand templates."
   },
   "firmware": {
-    "version": "v0.2.0",
+    "version": "v0.3.0",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "519138d0dfbfefe335bc35555b1fe66e85d7cd0d4cdf7a81a62e148ecb1344b4",
-    "notes": "TLS OTA, Wi-Fi scan crash fix, drone Remote-ID parser, capability flag."
+    "sha256": "248e89772b391b1ff2a24980e01cd5f2211cbecce5a504c4e16444e4fd4b11df",
+    "notes": "Extended-advertising BLE spam (rotating MAC), Wi-Fi scan crash fix, drone Remote-ID, TLS OTA. Public build ships with attacks disabled."
   }
 }
