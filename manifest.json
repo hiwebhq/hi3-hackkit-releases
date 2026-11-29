@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.30",
-    "versionCode": 33,
+    "versionName": "0.3.31",
+    "versionCode": 34,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "e9b8498939761df854f0dee0ba7307485dc27f272fd58ef61dd714bebe13ca4b",
-    "notes": "Capture: export captured PMKIDs as a hashcat .hc22000 file (Capture screen)."
+    "sha256": "730ee286caf78e6836ff7a37b8fe76dc61a941054f5f8e72d3bfc09bef686554",
+    "notes": "Mission: arm an autonomous recon/watch mission and sync what it finds (Settings > Mission)."
   },
   "firmware": {
-    "version": "v0.3.13",
+    "version": "v0.3.14",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "701e89f334bac19f5e4bb16c5a1e2a0321ce9ece6b312a0778ec1d307f0832c5",
-    "notes": "PMKID extraction for hashcat export. Public build: attacks disabled."
+    "sha256": "0d9c3ebbd2c8dd930ee2a122e6ffe8a415ef9c7fa1fe0bb68a141dadf0e25908",
+    "notes": "Autonomous drop-box mission (recon/watch, auto-resume). Public build: attacks disabled."
   }
 }
