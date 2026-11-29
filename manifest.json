@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.29",
-    "versionCode": 32,
+    "versionName": "0.3.30",
+    "versionCode": 33,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "df492fdb4c494b03e74cc2928f3a097436b20b56ba5119192148f122932cee92",
-    "notes": "Sessions: record a time/location-stamped test-session audit trail and export reports (Settings > Sessions)."
+    "sha256": "e9b8498939761df854f0dee0ba7307485dc27f272fd58ef61dd714bebe13ca4b",
+    "notes": "Capture: export captured PMKIDs as a hashcat .hc22000 file (Capture screen)."
   },
   "firmware": {
-    "version": "v0.3.12",
+    "version": "v0.3.13",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "e7a91df5456b5ee3b5b8ed7e878b70a43aaa0f5f79cf245423103e92d2b6612a",
-    "notes": "Karma reports probed SSIDs to the app. Public build: attacks disabled."
+    "sha256": "701e89f334bac19f5e4bb16c5a1e2a0321ce9ece6b312a0778ec1d307f0832c5",
+    "notes": "PMKID extraction for hashcat export. Public build: attacks disabled."
   }
 }
