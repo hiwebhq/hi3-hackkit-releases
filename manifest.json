@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.26",
-    "versionCode": 29,
+    "versionName": "0.3.27",
+    "versionCode": 30,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "68a83eabca15b821ca42147844a26aac9ac4dc7d91aa726ea564a61467b19b91",
-    "notes": "Attack Mode: enable/disable offensive features in-app with a two-step authorization confirm."
+    "sha256": "2391f3db3c6365b8bb790a9a38bad738d237711c821156d2e6f2384d27c27aab",
+    "notes": "Launcher grid: Help + Settings restored as cards (uniform 3x4). HackFlip 2 LED now blue while scanning."
   },
   "firmware": {
     "version": "v0.3.11",
