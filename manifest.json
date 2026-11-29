@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.21",
-    "versionCode": 24,
+    "versionName": "0.3.22",
+    "versionCode": 25,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "c9c0807ba120094df57e4ad207701da10026c2706d3f9b987aca87e161592982",
-    "notes": "Fixes 0.3.20 launch crash. Stakeout saved locations + animated radar sweep."
+    "sha256": "421d15ba67dec697b564378c8fc8b976903ee73ffe3ce6e722dcaf6b3aae4a95",
+    "notes": "Bloodhound shows BLE device type (AirTag, Tile, Flipper, drone, etc.) when picking a target."
   },
   "firmware": {
     "version": "v0.3.10",
