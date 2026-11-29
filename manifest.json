@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.11",
-    "versionCode": 14,
+    "versionName": "0.3.12",
+    "versionCode": 15,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "9990618b77c353c1aa7a32f0b01cd8b9b460a0c9b2576d87bbc6308300e80fd9",
-    "notes": "Stakeout full-screen radar + full-screen device list with vendor telemetry; scrollable contact/mesh lists."
+    "sha256": "b5036be310515163ad6c7ceebb1823001093df123fa22cfe29d9fb573160826a",
+    "notes": "Pairs with firmware v0.3.6: WiFi + BLE scanning fixed (dual-band hang, BLE ext-adv discovery). Stakeout full-screen radar/list + vendor telemetry."
   },
   "firmware": {
     "version": "v0.3.6",
