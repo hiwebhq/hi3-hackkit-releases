@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.23",
-    "versionCode": 26,
+    "versionName": "0.3.24",
+    "versionCode": 27,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "c459a7490d15d9762862d3b6577b8cc41fe1e9ce8b0e8b82ca2377500c5cdb3c",
-    "notes": "Portal: Stop now works + LIVE banner and state-aware Start/Stop toggle."
+    "sha256": "ead8d16c99f87cbcee269c6f86371c46bc6a4ee74a89ebcba1f4af9edf8e9644",
+    "notes": "Fixes WiFi-scan crash. Adds Stakeout proximity alarm-range (1/4..Full) with radar range ring."
   },
   "firmware": {
     "version": "v0.3.11",
