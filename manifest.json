@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.22",
-    "versionCode": 25,
+    "versionName": "0.3.23",
+    "versionCode": 26,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "421d15ba67dec697b564378c8fc8b976903ee73ffe3ce6e722dcaf6b3aae4a95",
-    "notes": "Bloodhound shows BLE device type (AirTag, Tile, Flipper, drone, etc.) when picking a target."
+    "sha256": "c459a7490d15d9762862d3b6577b8cc41fe1e9ce8b0e8b82ca2377500c5cdb3c",
+    "notes": "Portal: Stop now works + LIVE banner and state-aware Start/Stop toggle."
   },
   "firmware": {
-    "version": "v0.3.10",
+    "version": "v0.3.11",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "269245d1a4d8c536064e0ca62ddb1cec73b8131848fa17316fd2dd1eba10e0d4",
-    "notes": "Extended device info (temperature, chip id/serial, flash, heap, reset). Public build: attacks disabled."
+    "sha256": "fa39069957a4962a22dedaa57f84c1aefd25e7e25d71cdff9b433ae3ad9d2677",
+    "notes": "Portal stop now reports state; DNS cleanup. Public build: attacks disabled."
   }
 }
