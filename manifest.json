@@ -7,9 +7,9 @@
     "notes": "Stakeout full-screen radar + full-screen device list with vendor telemetry; scrollable contact/mesh lists."
   },
   "firmware": {
-    "version": "v0.3.5",
+    "version": "v0.3.6",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "237937996c79d327023c23ac7f8874cb30024e1eca582cac043d80ee76544d40",
-    "notes": "Mesh sweep status indicator, 802.15.4 mesh recon, HID mouse/media, GATT client, new WiFi attacks, deauth fix. Public build: attacks disabled."
+    "sha256": "91593bd745c8bfdd420c369cd6181edbbce99530a016cc7379cfc4354afd613b",
+    "notes": "Fixes WiFi + BLE scanning (BLE ext-adv discovery, WiFi 2.4GHz band + non-blocking scan). Public build: attacks disabled."
   }
 }
