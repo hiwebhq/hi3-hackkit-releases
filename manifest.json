@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.32",
-    "versionCode": 35,
+    "versionName": "0.3.33",
+    "versionCode": 36,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "c615ade5a7f5381da9763ac061ca6b95609ea82a47f141360c50554d1f3f8e12",
-    "notes": "Help refreshed: now covers Sessions, Mission, PMKID export, Karma and more."
+    "sha256": "43f2f229318a4ac007792a9eee4ab4d648cf6950e264b179faa4e2cd91155d7e",
+    "notes": "Handshake+PMKID hashcat export, on-device PSK triage, Bloodhound direction-finding, Overwatch MAC-rotation correlation."
   },
   "firmware": {
-    "version": "v0.3.14",
+    "version": "v0.3.15",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "0d9c3ebbd2c8dd930ee2a122e6ffe8a415ef9c7fa1fe0bb68a141dadf0e25908",
-    "notes": "Autonomous drop-box mission (recon/watch, auto-resume). Public build: attacks disabled."
+    "sha256": "f0a770eef96d24c20963edeb0476f1e33121a82cb3fcf14cae10c24479515d45",
+    "notes": "4-way handshake capture, on-device PMKID triage, MAC-rotation fingerprint. Public build: attacks disabled."
   }
 }
