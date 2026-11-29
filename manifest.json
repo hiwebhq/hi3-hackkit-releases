@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.27",
-    "versionCode": 30,
+    "versionName": "0.3.28",
+    "versionCode": 31,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "2391f3db3c6365b8bb790a9a38bad738d237711c821156d2e6f2384d27c27aab",
-    "notes": "Launcher grid: Help + Settings restored as cards (uniform 3x4). HackFlip 2 LED now blue while scanning."
+    "sha256": "9f660de51422970ca94d3114703b4bd09beaaf2274672f9ca39996c588dbe524",
+    "notes": "Karma: live list of probed SSIDs + a clear on/off toggle that reflects state."
   },
   "firmware": {
-    "version": "v0.3.11",
+    "version": "v0.3.12",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "fa39069957a4962a22dedaa57f84c1aefd25e7e25d71cdff9b433ae3ad9d2677",
-    "notes": "Portal stop now reports state; DNS cleanup. Public build: attacks disabled."
+    "sha256": "e7a91df5456b5ee3b5b8ed7e878b70a43aaa0f5f79cf245423103e92d2b6612a",
+    "notes": "Karma reports probed SSIDs to the app. Public build: attacks disabled."
   }
 }
