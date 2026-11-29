@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.31",
-    "versionCode": 34,
+    "versionName": "0.3.32",
+    "versionCode": 35,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "730ee286caf78e6836ff7a37b8fe76dc61a941054f5f8e72d3bfc09bef686554",
-    "notes": "Mission: arm an autonomous recon/watch mission and sync what it finds (Settings > Mission)."
+    "sha256": "c615ade5a7f5381da9763ac061ca6b95609ea82a47f141360c50554d1f3f8e12",
+    "notes": "Help refreshed: now covers Sessions, Mission, PMKID export, Karma and more."
   },
   "firmware": {
     "version": "v0.3.14",
