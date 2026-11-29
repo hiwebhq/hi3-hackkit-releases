@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.13",
-    "versionCode": 16,
+    "versionName": "0.3.14",
+    "versionCode": 17,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "3ca3966be827c27743a95ab3fa77686e102dc5007fdee789289eef7088ce4c26",
-    "notes": "Stakeout: Add-to-baseline (fold arrivals into baseline without rescanning). Pairs with firmware v0.3.6 scan fixes."
+    "sha256": "e87cceaa50f10cd8bd62e90a6029da42d0d8ab0b3a446111cffc1012ddb058a9",
+    "notes": "Bloodhound fixed: signal strength now tracks (firmware v0.3.7), and a hunt takes exclusive radio so Stakeout no longer interrupts it."
   },
   "firmware": {
-    "version": "v0.3.6",
+    "version": "v0.3.7",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "91593bd745c8bfdd420c369cd6181edbbce99530a016cc7379cfc4354afd613b",
-    "notes": "Fixes WiFi + BLE scanning (BLE ext-adv discovery, WiFi 2.4GHz band + non-blocking scan). Public build: attacks disabled."
+    "sha256": "4009ad996f43ce147954a32b6f57c12b4b7a3f8cc96709148eabbc909ba12c79",
+    "notes": "Bloodhound signal-strength fix (foxhunt BLE ext-adv discovery) + WiFi/BLE scan fixes. Public build: attacks disabled."
   }
 }
