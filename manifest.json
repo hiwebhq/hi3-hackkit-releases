@@ -7,9 +7,9 @@
     "notes": "Cache-busted update check (no more 5-min stale lag), full-screen Stakeout radar, Bloodhound+Overwatch self-serve scans, Mesh recon, HID mouse/media, GATT toolkit."
   },
   "firmware": {
-    "version": "v0.3.4",
+    "version": "v0.3.5",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "94154f7b8d26dfa18153a9f6e5bc6890b4de313a8dd634ed4df19a09df236158",
-    "notes": "802.15.4 mesh recon (experimental), HID mouse/media, GATT client, new WiFi attacks, threat detection, deauth fix. Public build: attacks disabled."
+    "sha256": "237937996c79d327023c23ac7f8874cb30024e1eca582cac043d80ee76544d40",
+    "notes": "Mesh sweep status indicator, 802.15.4 mesh recon, HID mouse/media, GATT client, new WiFi attacks, deauth fix. Public build: attacks disabled."
   }
 }
