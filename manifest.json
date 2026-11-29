@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.28",
-    "versionCode": 31,
+    "versionName": "0.3.29",
+    "versionCode": 32,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "9f660de51422970ca94d3114703b4bd09beaaf2274672f9ca39996c588dbe524",
-    "notes": "Karma: live list of probed SSIDs + a clear on/off toggle that reflects state."
+    "sha256": "df492fdb4c494b03e74cc2928f3a097436b20b56ba5119192148f122932cee92",
+    "notes": "Sessions: record a time/location-stamped test-session audit trail and export reports (Settings > Sessions)."
   },
   "firmware": {
     "version": "v0.3.12",
