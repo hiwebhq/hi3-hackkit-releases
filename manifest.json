@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.10",
-    "versionCode": 13,
+    "versionName": "0.3.11",
+    "versionCode": 14,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "1adad6d50f382d374078cc0e01c84a639ab35984c34a14b5d8a52607644b65be",
-    "notes": "Mesh sweep indicator (fw v0.3.5), cache-busted update check, full-screen Stakeout radar, Bloodhound+Overwatch self-serve scans, GATT toolkit, HID mouse/media."
+    "sha256": "9990618b77c353c1aa7a32f0b01cd8b9b460a0c9b2576d87bbc6308300e80fd9",
+    "notes": "Stakeout full-screen radar + full-screen device list with vendor telemetry; scrollable contact/mesh lists."
   },
   "firmware": {
     "version": "v0.3.5",
