@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.34",
-    "versionCode": 37,
+    "versionName": "0.3.35",
+    "versionCode": 38,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "e4490f9d9e15f514e09930dbc4ead5a30f30bc6ff315499718f68888cd44bb78",
-    "notes": "Help updated for handshake export, on-device PSK triage, Bloodhound direction-finding, and MAC-rotation correlation."
+    "sha256": "d2813741e3e9753301eb008c826012034cbae250e03caa4c64ed4b6fb3783c1b",
+    "notes": "Manage multiple HackFlips at once: a device-switcher bar to connect, switch between, and disconnect several boards."
   },
   "firmware": {
     "version": "v0.3.15",
