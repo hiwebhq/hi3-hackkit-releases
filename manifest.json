@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.37",
-    "versionCode": 40,
+    "versionName": "0.3.38",
+    "versionCode": 41,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "f3dec0473ec24bc6d875c728a96d3737fb80c0b53b88e04d7cd5428bdda3ed7d",
-    "notes": "Capture: tap-to-expand detail, group-by-device, per-type counts, new-only filter. Device info fixed; new icon; Settings sorted."
+    "sha256": "a5f1d50447dfcf8aa1d94bf02cb39ba13c989bc3f5161d04d5f94085b0b34bfd",
+    "notes": "Attacks: live deauth TX confirmation + tidier note. Karma: tag captured SSIDs and beacon-spam/copy them."
   },
   "firmware": {
     "version": "v0.3.16",
