@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.42",
-    "versionCode": 45,
+    "versionName": "0.3.43",
+    "versionCode": 46,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "2409793515299040f7ca987375efd7851e5eef8a65714d5e0c13b5b76660d240",
-    "notes": "Bluetooth attacks now use the same enable-with-authorization gate as WiFi."
+    "sha256": "6c4a75f1a26ad8a366640ddb8cd89379c40788c5c931b606a1bd4c0ea682205f",
+    "notes": "Bluetooth attacks: live TX confirmation, tighter layout."
   },
   "firmware": {
-    "version": "v0.3.17",
+    "version": "v0.3.18",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "37135488af63b81132f9cf3549fff1f5cce63335bef077031c4db39dabdcc613",
-    "notes": "Net scan status feedback (ping hits + join-failed). Device-info fix. Public build: attacks disabled."
+    "sha256": "0abc7afebb3bff9244ba824de5e136e12e7e350d4cd60c1fefb70c321df572dc",
+    "notes": "BLE spam TX count reporting. Public build: attacks disabled."
   }
 }
