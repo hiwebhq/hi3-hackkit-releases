@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.36",
-    "versionCode": 39,
+    "versionName": "0.3.37",
+    "versionCode": 40,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "0b367995975e2d0ff1de011ff9b609ebcea6e48412ff3f5bac9d117886fa0e81",
-    "notes": "New app icon; live packet capture now has type filters, search, pause/clear, and full non-truncated frame cards."
+    "sha256": "f3dec0473ec24bc6d875c728a96d3737fb80c0b53b88e04d7cd5428bdda3ed7d",
+    "notes": "Capture: tap-to-expand detail, group-by-device, per-type counts, new-only filter. Device info fixed; new icon; Settings sorted."
   },
   "firmware": {
-    "version": "v0.3.15",
+    "version": "v0.3.16",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "f0a770eef96d24c20963edeb0476f1e33121a82cb3fcf14cae10c24479515d45",
-    "notes": "4-way handshake capture, on-device PMKID triage, MAC-rotation fingerprint. Public build: attacks disabled."
+    "sha256": "90ab6617a4f55001690c8551063bc1b35b8c2c210483b361fb9f76e5dd385644",
+    "notes": "Sniff frames include SSID; device-info JSON no longer truncated. Public build: attacks disabled."
   }
 }
