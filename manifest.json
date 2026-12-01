@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.49",
-    "versionCode": 52,
+    "versionName": "0.3.50",
+    "versionCode": 53,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "0031abf78da2734f44509cab4936ebe23b44494af9fc6457d8740db6128e30d7",
-    "notes": "Watchtower fake-tower watch now runs in the background (foreground service) and notifies even when the app is closed."
+    "sha256": "c47ee17bbe2ca828ca0d0d9debd115091f7d3b18e1e666d6eeed8dadab0c9c54",
+    "notes": "Help: Watchtower topic refreshed (background watch + detail links)."
   },
   "firmware": {
     "version": "v0.3.20",
