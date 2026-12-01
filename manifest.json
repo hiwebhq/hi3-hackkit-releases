@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.50",
-    "versionCode": 53,
+    "versionName": "0.3.51",
+    "versionCode": 54,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "c47ee17bbe2ca828ca0d0d9debd115091f7d3b18e1e666d6eeed8dadab0c9c54",
-    "notes": "Help: Watchtower topic refreshed (background watch + detail links)."
+    "sha256": "bf77062c7d8fa4da5445dea6ad21d106009ec3952b4ab808d4638d71b495f3ca",
+    "notes": "Watchtower: one-tap 'Allow background' button to exempt the fake-tower watch from battery optimization."
   },
   "firmware": {
     "version": "v0.3.20",
