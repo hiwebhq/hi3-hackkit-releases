@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.44",
-    "versionCode": 47,
+    "versionName": "0.3.45",
+    "versionCode": 48,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "101c72ded04aac428e86ba6b0cf3800bda79158946360ffcaff17ab480d6b40e",
-    "notes": "Device management folded into the status line (tap to manage + device info); Capture page no longer scrolls off-screen."
+    "sha256": "804e97c0a8561feaf1a05a79baec784a1b98c1e14284676da4d1ff94811ad15f",
+    "notes": "Capture: Payload toggle + per-frame hex dump. About dialog on the logo."
   },
   "firmware": {
-    "version": "v0.3.18",
+    "version": "v0.3.19",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "0abc7afebb3bff9244ba824de5e136e12e7e350d4cd60c1fefb70c321df572dc",
-    "notes": "BLE spam TX count reporting. Public build: attacks disabled."
+    "sha256": "697187aedb1801d26d532c9f7e6dfe5a81a7353e5e4b73b5ecdbe5f376edcd9c",
+    "notes": "Raw-frame payload hex dumps (opt-in). Public build: attacks disabled."
   }
 }
