@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.38",
-    "versionCode": 41,
+    "versionName": "0.3.39",
+    "versionCode": 42,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "a5f1d50447dfcf8aa1d94bf02cb39ba13c989bc3f5161d04d5f94085b0b34bfd",
-    "notes": "Attacks: live deauth TX confirmation + tidier note. Karma: tag captured SSIDs and beacon-spam/copy them."
+    "sha256": "98151b8bfb2e0cbabe05017c2ac2721e81ed771aa0947bd6e2107e25385366c7",
+    "notes": "Net scan: live status, saved network profiles, readable results, explainer. Device-info now explains out-of-date firmware."
   },
   "firmware": {
-    "version": "v0.3.16",
+    "version": "v0.3.17",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "90ab6617a4f55001690c8551063bc1b35b8c2c210483b361fb9f76e5dd385644",
-    "notes": "Sniff frames include SSID; device-info JSON no longer truncated. Public build: attacks disabled."
+    "sha256": "37135488af63b81132f9cf3549fff1f5cce63335bef077031c4db39dabdcc613",
+    "notes": "Net scan status feedback (ping hits + join-failed). Device-info fix. Public build: attacks disabled."
   }
 }
