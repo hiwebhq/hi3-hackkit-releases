@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.45",
-    "versionCode": 48,
+    "versionName": "0.3.46",
+    "versionCode": 49,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "804e97c0a8561feaf1a05a79baec784a1b98c1e14284676da4d1ff94811ad15f",
-    "notes": "Capture: Payload toggle + per-frame hex dump. About dialog on the logo."
+    "sha256": "99e071addf0135c001e66c5a003225ef72f102833a3e25002699ce89d3d6e4c0",
+    "notes": "Bluetooth Trackers tab: detect AirTag/Tile, flag separated tags, ring + locate."
   },
   "firmware": {
-    "version": "v0.3.19",
+    "version": "v0.3.20",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "697187aedb1801d26d532c9f7e6dfe5a81a7353e5e4b73b5ecdbe5f376edcd9c",
-    "notes": "Raw-frame payload hex dumps (opt-in). Public build: attacks disabled."
+    "sha256": "a18fc712d21770dd4dd84e7dc257dab465fa0b7d1caaafbb9b7599fbb2fa01b6",
+    "notes": "Tracker ring (AirTag/Find My sound). Public build: attacks disabled."
   }
 }
