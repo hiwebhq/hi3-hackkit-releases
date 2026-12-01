@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.47",
-    "versionCode": 50,
+    "versionName": "0.3.48",
+    "versionCode": 51,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "f9ce4bbcb174d027642d3e18f713fc033be03291b98e9fe15de0baf91d3e6bae",
-    "notes": "New Watchtower module: fused counter-surveillance feed (confidence-scored) + phone-side IMSI-catcher/fake-tower check."
+    "sha256": "bb5f292b0aac60f97f4572548487590ede98307e5d62b0209910b15b3e322f48",
+    "notes": "Watchtower: continuous fake-tower watch (alerts); home grid tidied to a clean 3x4."
   },
   "firmware": {
     "version": "v0.3.20",
