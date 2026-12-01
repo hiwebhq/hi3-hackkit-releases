@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.35",
-    "versionCode": 38,
+    "versionName": "0.3.36",
+    "versionCode": 39,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "d2813741e3e9753301eb008c826012034cbae250e03caa4c64ed4b6fb3783c1b",
-    "notes": "Manage multiple HackFlips at once: a device-switcher bar to connect, switch between, and disconnect several boards."
+    "sha256": "0b367995975e2d0ff1de011ff9b609ebcea6e48412ff3f5bac9d117886fa0e81",
+    "notes": "New app icon; live packet capture now has type filters, search, pause/clear, and full non-truncated frame cards."
   },
   "firmware": {
     "version": "v0.3.15",
