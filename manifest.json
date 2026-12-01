@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.40",
-    "versionCode": 43,
+    "versionName": "0.3.41",
+    "versionCode": 44,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "77c599a6d413ea0c51603c13594300e316ab41c163272598f3fdf0893d4af685",
-    "notes": "Help updated: net-scan profiles/status, deauth TX confirmation, Karma tagging, capture viewer controls."
+    "sha256": "a620b81e726f4f2221c82011c21364ebff5a5eca1d56bcf8e19c73483534f31e",
+    "notes": "Capture: full-screen packet view (collapsible filters) + roomier inline live-frames list."
   },
   "firmware": {
     "version": "v0.3.17",
