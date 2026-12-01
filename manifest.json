@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.41",
-    "versionCode": 44,
+    "versionName": "0.3.42",
+    "versionCode": 45,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "a620b81e726f4f2221c82011c21364ebff5a5eca1d56bcf8e19c73483534f31e",
-    "notes": "Capture: full-screen packet view (collapsible filters) + roomier inline live-frames list."
+    "sha256": "2409793515299040f7ca987375efd7851e5eef8a65714d5e0c13b5b76660d240",
+    "notes": "Bluetooth attacks now use the same enable-with-authorization gate as WiFi."
   },
   "firmware": {
     "version": "v0.3.17",
