@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.39",
-    "versionCode": 42,
+    "versionName": "0.3.40",
+    "versionCode": 43,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "98151b8bfb2e0cbabe05017c2ac2721e81ed771aa0947bd6e2107e25385366c7",
-    "notes": "Net scan: live status, saved network profiles, readable results, explainer. Device-info now explains out-of-date firmware."
+    "sha256": "77c599a6d413ea0c51603c13594300e316ab41c163272598f3fdf0893d4af685",
+    "notes": "Help updated: net-scan profiles/status, deauth TX confirmation, Karma tagging, capture viewer controls."
   },
   "firmware": {
     "version": "v0.3.17",
