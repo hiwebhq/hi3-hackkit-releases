@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.46",
-    "versionCode": 49,
+    "versionName": "0.3.47",
+    "versionCode": 50,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "99e071addf0135c001e66c5a003225ef72f102833a3e25002699ce89d3d6e4c0",
-    "notes": "Bluetooth Trackers tab: detect AirTag/Tile, flag separated tags, ring + locate."
+    "sha256": "f9ce4bbcb174d027642d3e18f713fc033be03291b98e9fe15de0baf91d3e6bae",
+    "notes": "New Watchtower module: fused counter-surveillance feed (confidence-scored) + phone-side IMSI-catcher/fake-tower check."
   },
   "firmware": {
     "version": "v0.3.20",
