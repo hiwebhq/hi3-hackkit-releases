@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.43",
-    "versionCode": 46,
+    "versionName": "0.3.44",
+    "versionCode": 47,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "6c4a75f1a26ad8a366640ddb8cd89379c40788c5c931b606a1bd4c0ea682205f",
-    "notes": "Bluetooth attacks: live TX confirmation, tighter layout."
+    "sha256": "101c72ded04aac428e86ba6b0cf3800bda79158946360ffcaff17ab480d6b40e",
+    "notes": "Device management folded into the status line (tap to manage + device info); Capture page no longer scrolls off-screen."
   },
   "firmware": {
     "version": "v0.3.18",
