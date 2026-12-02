@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionName": "0.3.52",
-    "versionCode": 55,
+    "versionName": "0.3.53",
+    "versionCode": 56,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "dc97f13edfa0f26cfd70eb5a97d1e7ddb3a5ed986a03991a86bd9cdbbc0e0bba",
-    "notes": "Watchtower radar view; version number shown lower-left; fixes the update loop (0.3.51 shipped a 0.3.50 build)."
+    "sha256": "c49ae6b703e4b198e797e17e71d37ea48f367ce6a9f8bf4d34ce00242730d138",
+    "notes": "Fixes the Watchtower fake-tower check getting stuck on \"No serving cell is readable\"; no more false alert when Android hides the cell ID (e.g. Location off)."
   },
   "firmware": {
     "version": "v0.3.20",
