@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.54",
-    "versionCode": 57,
+    "versionName": "0.3.55",
+    "versionCode": 58,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "62eab0d9d28d37fb4cd7c1ceec25d5e77dbe8468020fb87f80ca0781a20a87c7",
-    "notes": "Attacks screen now shows whether the connected device firmware actually supports attacks (public builds answer \"unknown\" and transmit nothing). Includes the 0.3.53 Watchtower fake-tower fix."
+    "sha256": "0e0c6b3da34685352fd4206bfaa6eb70b414b5028cd4f81e3b7dd8c24b0f3965",
+    "notes": "Hi3-HackFlip app 0.3.55"
   },
   "firmware": {
     "version": "v0.3.20",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "a18fc712d21770dd4dd84e7dc257dab465fa0b7d1caaafbb9b7599fbb2fa01b6",
-    "notes": "Tracker ring (AirTag/Find My sound). Public build: attacks disabled."
+    "sha256": "f469ab7d99988b40f0e19fd0d2c0f414389cfee09c8c9435f8e42db1253f0355",
+    "notes": "Hi3-HackFlip firmware v0.3.20"
   }
 }
