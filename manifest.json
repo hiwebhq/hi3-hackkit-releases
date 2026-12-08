@@ -1,15 +1,15 @@
 {
   "app": {
-    "versionName": "0.3.56",
-    "versionCode": 59,
+    "versionName": "0.3.57",
+    "versionCode": 60,
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/app/hackflip.apk",
-    "sha256": "59dae67f290854a61d17f6e5c9e77c9862663f99882b3eedc598635da805eda1",
-    "notes": "Hi3-HackFlip app 0.3.56"
+    "sha256": "267814d22b3af4a6c09f8163d2f2a047e30a5cc4f5fe113829d50a4e972c0892",
+    "notes": "Hi3-HackFlip app 0.3.57"
   },
   "firmware": {
     "version": "v0.3.20",
     "url": "https://raw.githubusercontent.com/hiwebhq/hi3-hackkit-releases/main/firmware/hi3-hackflip.bin",
-    "sha256": "c8b728d0bf2c70e87d2a068806be11c139ef8fe8a2902c51664a7086860ca86a",
+    "sha256": "94e95089a7cf295e090eae1d7ac52e31f1ca7f08b56a95448d66532ce3d5f346",
     "notes": "Hi3-HackFlip firmware v0.3.20"
   }
 }
